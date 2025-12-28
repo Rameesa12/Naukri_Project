@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-28T22:18:48 IST" name="Suite" finished-at="2025-12-28T22:19:23 IST" duration-ms="35321">
+    <groups>
+    </groups>
+    <test started-at="2025-12-28T22:18:48 IST" name="Test" finished-at="2025-12-28T22:19:23 IST" duration-ms="35321">
+      <class name="test_pkg.NaukiriLogtest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:18:48 IST" name="setup" finished-at="2025-12-28T22:18:55 IST" duration-ms="7504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:18:56 IST" name="objmthd" finished-at="2025-12-28T22:18:58 IST" duration-ms="2114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="loginValidation()[pri:1, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:18:58 IST" name="loginValidation" finished-at="2025-12-28T22:18:59 IST" duration-ms="1827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginValidation -->
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:18:59 IST" name="objmthd" finished-at="2025-12-28T22:19:01 IST" duration-ms="2011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="logincheck()[pri:2, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:19:01 IST" name="logincheck" finished-at="2025-12-28T22:19:01 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logincheck -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test_pkg.NaukiriLogtest@179ece50]" started-at="2025-12-28T22:19:22 IST" name="tearDown" finished-at="2025-12-28T22:19:23 IST" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test_pkg.NaukiriLogtest -->
+      <class name="test_pkg.UpldTest">
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.UpldTest@1a677343]" started-at="2025-12-28T22:19:17 IST" name="objmthd" finished-at="2025-12-28T22:19:19 IST" duration-ms="2013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="uploadResumeTest()[pri:3, instance:test_pkg.UpldTest@1a677343]" started-at="2025-12-28T22:19:19 IST" name="uploadResumeTest" finished-at="2025-12-28T22:19:22 IST" duration-ms="3360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadResumeTest -->
+      </class> <!-- test_pkg.UpldTest -->
+      <class name="test_pkg.HomepageTest">
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:02 IST" name="objmthd" finished-at="2025-12-28T22:19:04 IST" duration-ms="2005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="Naukri()[pri:1, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:04 IST" name="Naukri" finished-at="2025-12-28T22:19:04 IST" depends-on-methods="loginValidation" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Naukri -->
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:04 IST" name="objmthd" finished-at="2025-12-28T22:19:06 IST" duration-ms="2003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="naukridropdown()[pri:2, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:06 IST" name="naukridropdown" finished-at="2025-12-28T22:19:07 IST" duration-ms="1318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- naukridropdown -->
+        <test-method is-config="true" signature="objmthd()[pri:0, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:07 IST" name="objmthd" finished-at="2025-12-28T22:19:09 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmthd -->
+        <test-method signature="Screenshots()[pri:3, instance:test_pkg.HomepageTest@6ed3ccb2]" started-at="2025-12-28T22:19:09 IST" name="Screenshots" finished-at="2025-12-28T22:19:17 IST" duration-ms="8227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Screenshots -->
+      </class> <!-- test_pkg.HomepageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
